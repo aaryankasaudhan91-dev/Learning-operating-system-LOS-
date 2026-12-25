@@ -1,4 +1,8 @@
 <p align="center">
+  <img src=".github/repo-card.png" alt="Synapse: Adaptive learning with six AI agent roles, on web, desktop and mobile." width="100%" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Version-2.0.0--v2-8A2BE2?style=for-the-badge&logo=rocket" alt="Version 2.0" />
   <img src="https://img.shields.io/badge/Decision%20Record-21%20Oct%202026-blue?style=for-the-badge" alt="Decision Record 2026-10-21" />
   <img src="https://img.shields.io/badge/Status-Active%20Architecture-brightgreen?style=for-the-badge" alt="Status" />
