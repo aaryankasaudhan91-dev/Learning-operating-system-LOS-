@@ -13,7 +13,7 @@ brag-output
 
 # Native application outputs
 desktop-dist/
-release/
+/release/
 *.exe
 **/dist-web/
 dist-web/
